@@ -24,7 +24,6 @@ install.packages("renv")
 renv::restore()
 ```
 
-
 Install MuSical in an environment "python37_musical" using conda or mamba: 
 
 ``` bash
